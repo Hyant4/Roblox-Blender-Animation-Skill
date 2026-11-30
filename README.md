@@ -1,5 +1,7 @@
 # Roblox Animation Skill para Blender
 
+**Português** · [English](README.en.md)
+
 **Roblox Animation Skill** transforma uma ideia em um pacote criativo para produzir animações verticais em estilo Roblox no Blender. Uma chamada cobre premissa, bíblia, roteiro, crítica, ambientação, stills e decupagem.
 
 ## Instalação e uso
