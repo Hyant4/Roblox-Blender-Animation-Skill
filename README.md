@@ -1,6 +1,6 @@
 # Diretor de Animação
 
-**Roblox Animation Skill** conduz a criação de um vídeo vertical em estilo Roblox, da ideia ao pacote visual para produção no Blender. Uma chamada reúne o trabalho de showrunner, roteiro, crítica, ambientação, stills e direção de câmera.
+**Roblox Animation Skill** conduz a criação de um vídeo vertical em estilo Roblox, da ideia ao pacote visual para produção no Blender. Uma chamada reúne o trabalho de showrunner, roteiro, crítica, ambientação, stills e direção de câmera. A skill delega a decupagem e o briefing a um subagente quando a ferramenta estiver disponível.
 
 | Etapa | Entrega |
 | --- | --- |
