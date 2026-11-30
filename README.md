@@ -88,12 +88,14 @@ You can also bring an existing script and ask for camera direction only. If you 
 
 ### Camera Director and script validation
 
-When subagent tools are available, the skill hands the revised script and visual material to a **Camera Director** in a separate context. The Camera Director produces the shot breakdown and Blender brief. The main agent checks both. In sessions without subagent tools, the main agent handles camera direction using the same reference. [Camera direction guide (Portuguese)](.agents/skills/roblox-animation-skill/references/diretor-de-camera.md)
+When subagent tools are available, the skill hands the revised script and visual material to a **Camera Director** in a separate context. The Camera Director produces the shot breakdown and Blender brief. The main agent checks both. In sessions without subagent tools, the main agent handles camera direction using the same reference. [Camera direction guide](.agents/skills/roblox-animation-skill/references/en/camera-direction.md)
 
-The critique stage includes an editorial review. For a separate check, the Python script uses authenticated Claude Code and Codex CLI sessions to evaluate the episode bible and script. [Script validation guide (Portuguese)](.agents/skills/roblox-animation-skill/references/validacao.md)
+The critique stage includes an editorial review. For a separate check, the Python script uses authenticated Claude Code and Codex CLI sessions to evaluate the episode bible and script. [Script validation guide](.agents/skills/roblox-animation-skill/references/en/script-validation.md)
 
-### References
+### References in English
 
-- [Skill instructions (Portuguese)](.agents/skills/roblox-animation-skill/SKILL.md)
-- [Episode template (Portuguese)](.agents/skills/roblox-animation-skill/references/modelo-episodio.md)
-- [Sample opening with still-frame notes and a shot breakdown (Portuguese)](.agents/skills/roblox-animation-skill/references/decupagem-exemplo.md)
+- [Complete workflow](.agents/skills/roblox-animation-skill/references/en/workflow.md) and [Showrunner guide](.agents/skills/roblox-animation-skill/references/en/showrunner.md)
+- [Episode template](.agents/skills/roblox-animation-skill/references/en/episode-template.md) and [earlier episode-writing method](.agents/skills/roblox-animation-skill/references/en/legacy-episode-writing.md)
+- [Script critique](.agents/skills/roblox-animation-skill/references/en/script-critique.md) and [independent review prompt](.agents/skills/roblox-animation-skill/references/en/script-review-prompt.md)
+- [Setting design](.agents/skills/roblox-animation-skill/references/en/setting-design.md) and [stills guide](.agents/skills/roblox-animation-skill/references/en/stills.md)
+- [Camera example with a five-second shot breakdown](.agents/skills/roblox-animation-skill/references/en/camera-example.md)
