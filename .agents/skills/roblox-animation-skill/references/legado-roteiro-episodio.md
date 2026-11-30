@@ -1,6 +1,6 @@
 # Roteiro de episódio
 
-Objetivo: história coesa, plot twist justo, texto de qualidade. Responder ao dono do canal em português. Regras de direção e diversidade ficam nas referências de [direção](diretor-de-camera.md) e [ambientação](ambientacao.md); não duplicar aqui.
+Objetivo: história coesa, plot twist justo, texto de qualidade. Use o idioma definido para a entrega. Regras de direção e diversidade ficam nas referências de [direção](diretor-de-camera.md) e [ambientação](ambientacao.md); não duplicar aqui.
 
 Base: ideias das skills `story-skills` (premise-workshop, plot-structure, theme-craft, scene-craft, revision-continuity, line-editing, series-continuity), adaptadas a vídeo narrado.
 
@@ -29,7 +29,7 @@ Responder por escrito, uma linha cada. Se uma resposta for fraca, melhorar a ide
 2. **Falha**: o defeito que cria o problema e que a virada expõe.
 3. **Regra do mundo**: uma regra estranha e simples, dita no começo e obedecida até o fim.
 4. **Conflito**: o que impede o desejo e o custo de falhar.
-5. **Tema**: a ideia sob a história, em uma frase (ex.: "quem precisa de plateia acaba sozinho"). Entra no cabeçalho como `# Tema:`.
+5. **Tema**: a ideia sob a história, em uma frase (ex.: "quem precisa de plateia acaba sozinho"). Registre o tema no cabeçalho, com um título no idioma da entrega.
 6. **Virada**: o que o público descobre e que reinterpreta o começo.
 7. **Última imagem**: o quadro que fica na cabeça.
 8. **Gancho visual**: o que já chama o olhar no quadro zero, o detalhe que torna esse foco legível no celular, o que muda até 3 s, a pergunta que permanece aos 5 s e onde a história responde. Na escolha entre sementes, descreva o gancho como uma imagem filmável.
@@ -108,7 +108,7 @@ Formato para consulta: cenas numeradas em `roteiros/NN-nome-roteiro.md`, com aç
 
 **Cabeçalho:** título, tipo de virada, tema, gancho, elenco e figurino, cidade e lugares, continuidade dos objetos e tabela de pistas. Para uma continuação, anote o que ficou aberto na parte anterior.
 
-**Abertura**: escreva primeiro o que o espectador vê no primeiro segundo, em uma frase com uma ação concreta. Ex.: “O gigante já tem dois dedos dentro da janela do ônibus, a um palmo do vigia.” A primeira fala mantém a assinatura "Nessa cidade..." ou "Nesse mundo..." enquanto essa imagem já está na tela. Registre no cabeçalho como `# Gancho visual:` (imagem no quadro zero, ação legível até 1 s, mudança até 3 s, pergunta aos 5 s). Os critérios de design e revisão da prévia estão em [Stills](stills.md).
+**Abertura**: escreva primeiro o que o espectador vê no primeiro segundo, em uma frase com uma ação concreta. Ex.: “O gigante já tem dois dedos dentro da janela do ônibus, a um palmo do vigia.” A primeira fala apresenta a regra com uma construção que soe natural no idioma da entrega enquanto a imagem já está na tela. Registre no cabeçalho como gancho visual (imagem no quadro zero, ação legível até 1 s, mudança até 3 s, pergunta aos 5 s). Os critérios de design e revisão da prévia estão em [Stills](stills.md).
 
 Qualidade do texto:
 - **Uma ideia por frase**, em geral até 12 palavras. Frase longa só em calma e se der para ler sem fôlego.
@@ -145,7 +145,7 @@ Ler do início ao fim como público, depois como detetive. Dar nota de 1 a 5 em 
 10. **Rever**: ao rever, aparece algo novo.
 
 Verificações:
-- [ ] Primeira linha com "Nessa cidade" ou "Nesse mundo".
+- [ ] Primeira linha apresenta a regra do mundo no idioma da entrega.
 
 - [ ] Toda pergunta aberta foi respondida ou é gancho intencional.
 - [ ] Furos: quem estava onde, quem sabia o quê, objeto sem origem, personagem que some.

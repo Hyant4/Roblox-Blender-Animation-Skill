@@ -1,6 +1,6 @@
 # Camera direction
 
-Plan the staging and camera for the episode. The installed workflow writes its production notes in Brazilian Portuguese.
+Plan the staging and camera for the episode. Use the delivery language specified by the main agent for notes, the shot breakdown, and the Blender brief.
 
 ## Inputs
 

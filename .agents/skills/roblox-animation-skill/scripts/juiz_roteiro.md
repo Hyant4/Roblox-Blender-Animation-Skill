@@ -6,6 +6,8 @@ justo agora, coincidências convenientes, regras do mundo quebradas ou mal aplic
 Leia a bíblia (se houver) e o roteiro abaixo. Depois responda **somente com um objeto JSON**, sem texto antes ou depois,
 neste formato:
 
+Escreva os campos de texto no idioma de entrega quando ele for indicado. Na ausência de indicação, use o idioma principal do roteiro. Avalie as falas no idioma e no registro em que foram escritas, inclusive quando houver diálogo em mais de uma língua. Preserve as citações na forma original. Use as chaves JSON e os valores enumerados do esquema exatamente como estão.
+
 {
   "fatos_visiveis": [
     {"fato": "algo do mundo que qualquer um pode ver", "quem_pode_ver": "quem", "desde_quando": "há quanto tempo é visível"}
@@ -42,11 +44,6 @@ Regras obrigatórias:
    Citação inventada ou parafraseada invalida o seu parecer inteiro.
 9. `tipo`: `surpresa_sem_causa`, `por_que_agora`, `personagem_burro`, `coincidencia`, `regra_quebrada`, `motivacao`,
    `quem_faz` ou `outro`.
-12. **Quem faz o quê (`quem_faz`):** a narração é só ouvida, e o narrador é o protagonista falando, não a voz de um
-    livro. Ação sem pronome ou nome dito ("Acordei. Olhei pro peito." em vez de "Eu acordei, eu olhei pro peito") é `amarelo`. Toda frase de ação precisa deixar claro quem faz e em quem.
-    Frase sem sujeito, objeto agindo sozinho quando foi o narrador ("do susto, o celular voou" em vez de "joguei o
-    celular"), ou pronome com dois referentes possíveis, em que o ouvinte não sabe quem agiu: `vermelho`.
-    Palavra que um brasileiro jovem não fala em voz alta ("adentrar", "contudo", "repentinamente"): `amarelo`.
-10. JSON válido: chaves e valores sempre entre aspas duplas, como no modelo acima. Se precisar destacar uma palavra
-    dentro de um valor, use aspas simples ('assim') dentro das aspas duplas; nunca aspas duplas soltas no meio do texto.
-11. `veredito`: `REPROVADO` se houver qualquer achado vermelho; senão `APROVADO`.
+10. **Quem faz o quê.** Escute a fala como alguém do público previsto. Sujeitos implícitos e expressões regionais funcionam quando são naturais para a língua, a variante e o contexto. Marque `quem_faz` como `vermelho` se a pessoa que ouve não conseguir identificar quem agiu ou quem recebeu a ação. Marque `amarelo` para um registro que soe artificial para o personagem ou para o público.
+11. Produza JSON válido. Use aspas duplas nas chaves e nos valores de texto. Dentro de um valor, use aspas simples para destacar palavras.
+12. Use `REPROVADO` em `veredito` quando houver achado vermelho. Caso contrário, use `APROVADO`.

@@ -1,6 +1,6 @@
 # Earlier episode-writing method
 
-This reference documents the earlier workflow for a cohesive story, a fair twist, and clean prose. The channel workflow communicates with its owner in Portuguese. See [Camera direction](camera-direction.md) and [Setting design](setting-design.md) for production and variety guidelines, and [Showrunner](showrunner.md) for the current format and pacing.
+This reference documents the earlier workflow for a cohesive story, a fair twist, and clean prose. Use the selected delivery language. See [Camera direction](camera-direction.md) and [Setting design](setting-design.md) for production and variety guidelines, and [Showrunner](showrunner.md) for the current format and pacing.
 
 The approach adapts the `story-skills` methods for premise, plot, theme, scene craft, continuity, and line editing to narrated videos.
 
@@ -29,7 +29,7 @@ Answer each item in one line. Strengthen weak answers before drafting.
 2. **Flaw.** What creates the problem and what the twist exposes.
 3. **World rule.** A strange, simple rule stated early and followed through the ending.
 4. **Conflict.** What stands in their way and what failure costs.
-5. **Theme.** State the idea underneath the story in one sentence. “People who need an audience end up alone” is one example. Record it as `# Tema:` in the script header.
+5. **Theme.** State the idea underneath the story in one sentence. “People who need an audience end up alone” is one example. Record the theme in the script header with a heading in the delivery language.
 6. **Twist.** What viewers discover that changes how they understand the opening.
 7. **Final image.** The frame that sticks with viewers.
 8. **Visual hook.** What grabs attention in the first frame, what makes it legible on a phone, what changes by three seconds, what question remains at five seconds, and where the story answers it. Describe a shootable image when offering seeds.
@@ -108,7 +108,7 @@ Use numbered scenes in `roteiros/NN-nome-roteiro.md` with visible action and spo
 
 Record the title, type of twist, theme, hook, cast and costumes, town and locations, prop continuity, and clue table in the header. For a sequel, list what the previous part left open.
 
-**Opening.** First write a concrete action the viewer can see in the first second. For example, “The giant already has two fingers inside the bus window, inches from the guard.” Start the spoken line with “In this town…” or “In this world…” while the image is on screen. Under `# Gancho visual:`, record the first frame, what reads by one second, what changes by three seconds, and the question at five seconds. See [Stills](stills.md) for design and preview checks.
+**Opening.** First write a concrete action the viewer can see in the first second. For example, “The giant already has two fingers inside the bus window, inches from the guard.” Introduce the rule with a phrase that sounds natural in the delivery language while the image is on screen. Under a visual hook heading, record the first frame, what reads by one second, what changes by three seconds, and the question at five seconds. See [Stills](stills.md) for design and preview checks.
 
 ### Line editing
 
@@ -144,7 +144,7 @@ Read the script from start to finish as a viewer, then as a detective. Score eac
 
 Checklist:
 
-- [ ] The first line starts with “In this town” or “In this world.”
+- [ ] The first line establishes the world rule in the delivery language.
 - [ ] Every open question is answered or left as a deliberate hook.
 - [ ] Check where everyone was, who knew what, where props came from, and whether any character disappears from the story.
 - [ ] The town, cast, and at least four location types differ from the previous three episodes. Earlier projects used `checar_diversidade` for this check.

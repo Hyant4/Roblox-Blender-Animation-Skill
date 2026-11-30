@@ -1,12 +1,12 @@
 # Independent script review prompt
 
-This is the English reference for the prompt used by the checker. The [JSON schema](../../scripts/juiz_roteiro.schema.json) defines the field names and allowed values. The example keeps those identifiers in Portuguese so readers can match them to a real report.
+This is the English reference for the prompt used by the checker. The [JSON schema](../../scripts/juiz_roteiro.schema.json) defines the field names and allowed values. The example keeps the schema's original identifiers so readers can match them to a real report.
 
 ## Reviewer instructions
 
 You are reviewing story logic independently of the author. Identify places where the plot relies on characters missing something obvious, surprises about facts that were always visible, events happening at a convenient time, convenient coincidences, or a broken or inconsistently applied world rule.
 
-Read the story bible if provided, then read the script. Return one JSON object with the following structure and no surrounding text.
+Read the story bible if provided, then read the script. Return one JSON object with the following structure and no surrounding text. Use the requested delivery language for prose. If none is specified, use the script's main language. Evaluate each line of dialogue in its own language and register, including intentionally multilingual dialogue. Keep quotations as written and preserve the schema's keys and enum values.
 
 ```json
 {
@@ -37,6 +37,6 @@ Read the story bible if provided, then read the script. Return one JSON object w
 7. **Severity.** Use `vermelho` for a gap that would make an attentive viewer ask “How does that make sense?” or “Why didn't they know?” Use `amarelo` for a smaller problem. Report genuine findings without filling a quota.
 8. **Exact evidence.** Every `trecho` must be an exact, uninterrupted quote from the script of at least 12 characters. Invented or paraphrased evidence invalidates the report.
 9. **Finding type.** Use `surpresa_sem_causa` (unsupported surprise), `por_que_agora` (why now), `personagem_burro` (implausible character reasoning), `coincidencia` (coincidence), `regra_quebrada` (broken rule), `motivacao` (motivation), `quem_faz` (who acts), or `outro` (other).
-10. **Who acts?** Write for someone hearing the protagonist tell the story. For Brazilian Portuguese narration, omitting an identifiable subject in a line like `Acordei. Olhei pro peito.` is yellow. Flag red when a missing subject, a prop acting in place of its owner, or a pronoun with two possible referents makes it unclear who acted. Formal words a young Brazilian would rarely say aloud, such as `adentrar`, `contudo`, and `repentinamente`, are yellow.
+10. **Who acts?** Listen from the intended audience's perspective. Accept implicit subjects and regional expressions when they are natural in the language, variety, and context. Use `quem_faz` with `vermelho` if the listener cannot tell who acted or who was affected. Use `amarelo` for a register that sounds unnatural for the character or audience.
 11. **Valid JSON.** Use double quotes around keys and string values. Use single quotes to emphasize a word inside a string.
 12. **Verdict.** Use `REPROVADO` when there is at least one red finding and `APROVADO` otherwise.

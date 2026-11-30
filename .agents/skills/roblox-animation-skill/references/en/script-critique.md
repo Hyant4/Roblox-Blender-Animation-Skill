@@ -1,6 +1,6 @@
 # Script critique
 
-Review the story as a demanding critic and a curious viewer. Give specific feedback in the user's language. Flag what breaks the story and give credit where it is earned.
+Review the story as a demanding critic and a curious viewer. Give specific feedback in the delivery language. Evaluate dialogue against natural usage in the script's language, variety, and register. Quote the source in its original language. Flag what breaks the story and give credit where it is earned.
 
 ## Process
 

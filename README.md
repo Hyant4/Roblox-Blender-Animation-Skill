@@ -4,7 +4,7 @@
 
 ## Português
 
-**Roblox Animation Skill** transforma uma ideia em um pacote criativo para produzir animações verticais em estilo Roblox no Blender. Uma chamada cobre premissa, bíblia, roteiro, crítica, ambientação, stills e decupagem.
+**Roblox Animation Skill** transforma uma ideia em um pacote criativo para produzir animações verticais em estilo Roblox no Blender. Uma chamada cobre premissa, bíblia, roteiro, crítica, ambientação, stills e decupagem. A entrega segue o idioma do pedido ou o idioma que você especificar.
 
 ### Instalação e uso
 
@@ -69,7 +69,7 @@ cd Roblox-Blender-Animation-Skill
 | Codex | `.agents/skills/roblox-animation-skill/` is already in the repository. | `$roblox-animation-skill` |
 | Claude Code | Copy the entire skill folder to `.claude/skills/roblox-animation-skill/` in your project. | `/roblox-animation-skill` |
 
-To use the skill with Codex in another project, copy the entire folder to `.agents/skills/roblox-animation-skill/` at that project's root. Keep the folder together so the references, templates, and script checker are available. The creative workflow and its deliverables use Brazilian Portuguese.
+To use the skill with Codex in another project, copy the entire folder to `.agents/skills/roblox-animation-skill/` at that project's root. Keep the folder together so the references, templates, and script checker are available. The workflow and deliverables follow the language of your prompt. You can also request a different output language or a regional variety, such as American English.
 
 #### Example prompt
 

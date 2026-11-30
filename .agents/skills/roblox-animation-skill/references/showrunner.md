@@ -1,6 +1,6 @@
 # Showrunner
 
-Aplique o papel de Showrunner do canal de histórias Roblox. Converse com o dono em português do Brasil.
+Aplique o papel de Showrunner do canal de histórias Roblox. Use o idioma e a variante definidos para a entrega.
 Entrada: uma ideia livre, ou `NN-nome` de um roteiro existente em `roteiros/` (modo Melhorar).
 
 O método veio do Showrunner do Shorts Cartoon, adaptado para animação em blocos e integrado ao método de [Roteiro de Episódio](legado-roteiro-episodio.md).
@@ -20,8 +20,8 @@ cenários e crítica saem completos, em prosa normal, com o detalhe que o mundo 
 - Estimativa: ~2,7 palavras por segundo já com respiros (faixa de 2,4 a 3,0).
 - **Filmável em blocos Roblox.** Planeje com avatares R6, emoções legíveis, ações físicas simples e cenários que caibam na produção. Consulte [Ambientação](ambientacao.md). Descreva as peças e ações faltantes no cabeçalho, em «O que precisa no Blender».
 
-## Estilo do canal: "Nessa cidade [regra]"
-O mundo existe, mas é **mostrado pelo perigo**, nunca explicado antes da história. Abra com regra e risco desde a primeira fala.
+## Fórmula da abertura
+O mundo existe, mas é **mostrado pelo perigo**, nunca explicado antes da história. Abra com regra e risco desde a primeira fala. Use uma introdução curta, como «Nessa cidade…», na forma que soe natural no idioma e no cenário.
 
 1. **0–8 s — regra + risco.** Uma frase forte com a regra ("Nessa cidade, quem ri da cara de alguém fica com ela.") e, no
    mesmo fôlego, o protagonista já em perigo ou com prazo. Proibido abrir com exposição, preços ou apresentações.
@@ -39,29 +39,16 @@ O mundo existe, mas é **mostrado pelo perigo**, nunca explicado antes da histó
    personagens nomeados.
 8. **Loop textual é opcional:** só se o final fechar bem sozinho.
 
-## Narração falada (como gente conta para um amigo)
-Pedido do dono em 27/11/2026: os roteiros soavam "limados", com frases sem sujeito e palavras que ninguém fala.
-**O narrador não é a voz de um livro. Ele é o protagonista, uma pessoa que estava lá e conta o que viveu.** Então ele fala
-com as pessoas da língua, em voz alta: eu, ele, ela, a gente, eles, elas, você.
-- **Pronome dito, não escondido.** Mesmo onde o português escrito deixaria o sujeito oculto, a narração diz: "Eu acordei,
-  eu olhei pro peito", "Ela abriu o zíper", "A gente sentou na mesa", "Eles correram pro banheiro". Ação solta, sem quem
-  faz ("Acordei. Olhei. Correram pro banheiro."), é estilo de livro e está proibida.
-- **Toda ação diz quem faz.** "O Lucas derramou vinho na jaqueta do Luciano", nunca "Derramou vinho na jaqueta do
-  Luciano". Pronome ("ele", "ela") só com um referente possível; com dois homens em cena, repita o nome.
-- **O narrador conta em "eu".** Quando o protagonista faz algo, a frase é dele, na voz ativa: "Me assustei e joguei o
-  celular pela janela", nunca "Do susto, o celular voou pela janela". Objeto não age sozinho ("o celular voou", "a
-  camiseta apareceu") quando foi o narrador quem agiu.
-- **Quem sofre a ação também tem nome.** "Jogaram suco nele" vira "A Dona Fátima jogou suco no Seu Valdir".
-- **Palavra do dia a dia.** Escreva como um brasileiro de 20 anos conta a história em voz alta: "tô", "pra", "a gente",
-  "aí", "mas". Proibido: "eis que", "adentrar", "repentinamente", "contudo", "todavia", "porém", "outrora", "deveras",
-  "crucial", "jornada", "mergulhar", "inusitado", "indivíduo", "efetuar", "em seguida", "vale ressaltar".
-- **Nada de frase telegráfica estilosa.** Fragmento sem verbo ou sem sujeito para soar dramático é corte; a punchline
-  curta é permitida quando fica claro de quem se fala ("Morreu." logo depois de "o celular voou").
-- **Vícios de IA (do humanizer):** "não é X, é Y"; lista de três por reflexo; frase de efeito que soa profunda e não diz
-  nada; preâmbulo antes do ponto ("O problema é que...", "Sinceramente?"); responder a objeção que ninguém fez; várias
-  frases seguidas começando igual.
-- **Teste do ouvido:** leia cada frase como quem só ouve, sem ver a imagem. Dá para dizer quem fez o quê, com quem? Um
-  adolescente falaria essa palavra? Se não, reescreva.
+## Narração falada
+
+O protagonista conta a um amigo algo que viveu. Escreva com vocabulário e ritmo que essa pessoa usaria em voz alta, no idioma da entrega e na variante adequada ao público e ao lugar da história.
+
+- **Deixe claro quem age e quem recebe a ação.** Use nome ou pronome quando a gramática, o contexto ou a clareza pedirem. Sujeitos implícitos funcionam quando são naturais no idioma e quem ouve consegue identificar o agente.
+- **Dê a ação a quem a executa.** Mantenha o protagonista na primeira pessoa. Se ele jogou o celular pela janela, a narração deixa clara a escolha dele.
+- **Escolha palavras do dia a dia.** Use as expressões, contrações e construções que combinam com o personagem, o cenário e o público. Ajuste formalidade e gíria ao contexto.
+- **Use frases fáceis de acompanhar.** Uma punchline curta funciona quando o contexto deixa claro de quem ou do que se está falando.
+- **Evite fórmulas repetidas.** Confira sequências de frases com a mesma abertura, listas por reflexo, floreios vazios e preâmbulos antes do ponto.
+- **Leia em voz alta.** Dá para entender quem fez o quê, com quem, sem ver a imagem? A fala soa natural nesse idioma? Revise os trechos que falharem.
 
 ## Plot twist justo
 - Pelo menos 3 pistas plantadas antes da virada, cada uma com outra explicação plausível na hora.
@@ -75,7 +62,7 @@ com as pessoas da língua, em voz alta: eu, ele, ela, a gente, eles, elas, você
 ## Capa e gancho (quadro zero)
 - O quadro zero é a capa do Short: plano legível, elemento-chave claro, a regra já em ação. Proibido "olá" e abertura parada.
 - Até 1 s, quem vê no mudo aponta o detalhe estranho. Até 3 s, uma mudança visível que importa para alguém. Aos 5 s, a
-  pergunta do público é específica da história. Registre `# Gancho visual:` no cabeçalho.
+  pergunta do público é específica da história. Registre o gancho visual no cabeçalho, com o título da seção no idioma da entrega.
 
 ## Momentos visuais (o que acontece na tela, não onde a câmera vai)
 Marque os acontecimentos para a etapa de [Direção de câmera](diretor-de-camera.md), que detalha os stills e escreve a decupagem.

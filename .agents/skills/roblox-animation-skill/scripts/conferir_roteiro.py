@@ -6,7 +6,7 @@ em código: citações que não existem no roteiro invalidam o juiz, tabelas vaz
 vermelho reprova o roteiro.
 
 Uso:
-  python conferir_roteiro.py juizes  <roteiro> [--biblia B] [--saida PASTA]
+  python conferir_roteiro.py juizes  <roteiro> [--biblia B] [--saida PASTA] [--language LANGUAGE]
       roda os dois juízes e grava juiz-claude.json e juiz-codex.json na pasta de saída;
   python conferir_roteiro.py conferir <roteiro> [--saida PASTA]
       confere os pareceres e o conteúdo do roteiro; sai com código 1 se reprovar.
@@ -41,8 +41,11 @@ def pasta_padrao(roteiro):
     return Path.cwd() / "outputs" / roteiro.stem.removesuffix("-roteiro").removesuffix("-ritmo")
 
 
-def pedido(roteiro, biblia):
+def pedido(roteiro, biblia, idioma=None):
     partes = [PROMPT.read_text(encoding="utf-8")]
+    if idioma:
+        partes.append(f"\n\nEscreva os campos de texto do parecer em {idioma}. "
+                      "Considere a variante indicada ao avaliar falas escritas nesse idioma.")
     if biblia:
         partes.append(f"\n\n## BÍBLIA\n\n{Path(biblia).read_text(encoding='utf-8')}")
     partes.append(f"\n\n## ROTEIRO\n\n{roteiro.read_text(encoding='utf-8')}")
@@ -66,9 +69,9 @@ def extrair_json(texto):
     return valor
 
 
-def rodar_juizes(roteiro, biblia, saida):
+def rodar_juizes(roteiro, biblia, saida, idioma=None):
     saida.mkdir(parents=True, exist_ok=True)
-    texto = pedido(roteiro, biblia)
+    texto = pedido(roteiro, biblia, idioma)
     comandos = {
         # Contexto limpo: sem sessão salva e sem ferramentas; só lê o que vai no pedido.
         # --json-schema força JSON válido (aspas soltas no texto quebravam o parecer).
@@ -203,10 +206,11 @@ if __name__ == "__main__":
     p.add_argument("roteiro", type=Path)
     p.add_argument("--biblia", type=Path)
     p.add_argument("--saida", type=Path)
+    p.add_argument("--language", help="Language for the judges’ written comments. Defaults to the script language.")
     args = p.parse_args()
     roteiro = args.roteiro.resolve()
     saida = (args.saida or pasta_padrao(roteiro)).resolve()
     if args.etapa == "juizes":
-        sys.exit(0 if rodar_juizes(roteiro, args.biblia, saida) else 1)
+        sys.exit(0 if rodar_juizes(roteiro, args.biblia, saida, args.language) else 1)
     else:
         sys.exit(0 if conferir(roteiro, saida, args.biblia) else 1)

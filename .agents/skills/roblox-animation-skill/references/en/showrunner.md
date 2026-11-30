@@ -1,6 +1,6 @@
 # Showrunner
 
-Use this role to develop a Roblox-style story episode. The installed skill works with the channel owner in Brazilian Portuguese. Start from a new idea or use `NN-nome` to find a script in `roteiros/` and revise it.
+Use this role to develop a Roblox-style story episode. Use the delivery language and variety selected for the episode. Start from a new idea or use `NN-nome` to find a script in `roteiros/` and revise it.
 
 The method comes from the Shorts Cartoon Showrunner workflow, adapted for blocky animation and combined with the [earlier episode-writing method](legacy-episode-writing.md).
 
@@ -20,9 +20,9 @@ Use terse session modes such as `caveman` and `ponytail` for code and status upd
 - Estimate about 2.7 words per second including pauses, with a range of 2.4 to 3.0.
 - **Stage it in Roblox-style blocks.** Design for R6 avatars, readable expressions, simple physical actions, and feasible sets. See [Setting design](setting-design.md). Flag any assets and actions the production team needs to build under **What Blender needs** in the header.
 
-## The channel formula — “In this town, [rule]”
+## The opening formula
 
-Reveal the world through the danger the rule creates. Put both the rule and the risk in the opening line.
+Reveal the world through the danger the rule creates. Put both the rule and the risk in the opening line. An opening like “In this town…” can work when it sounds natural in the delivery language and fits the setting.
 
 1. **0–8 seconds — rule and risk.** State a strong rule, such as “In this town, if you laugh at someone’s face, it becomes yours.” Put the protagonist in danger or on a deadline in the same breath. Start with the event itself and save exposition, prices, and introductions for when the audience needs them.
 2. **By 20 seconds — personal stakes.** Establish what the protagonist wants now and what they stand to lose. Start the conflict by the first quarter of the runtime.
@@ -35,16 +35,14 @@ Reveal the world through the danger the rule creates. Put both the rule and the 
 
 ## Conversational narration
 
-The protagonist is telling a friend what they lived through. Give them the rhythm and vocabulary of a person speaking out loud.
+The protagonist is telling a friend what they lived through. Write in the delivery language with the vocabulary and rhythm that character would use aloud. Adapt the register and regional expressions to the audience and setting.
 
-- **Say who is acting.** Brazilian Portuguese can omit a subject in writing. In this workflow, say it in the narration whenever it helps the listener track the action. `Eu acordei, eu olhei pro peito` means “I woke up and looked down at my chest.” Other examples are “She unzipped it,” “We sat down at the table,” and “They ran to the bathroom.”
-- **Name the actor when a pronoun could point to two people.** Use “Lucas spilled wine on Luciano’s jacket.” Make the person who took the action clear even when the viewer is only listening.
-- **Keep the protagonist in first person and let them own their actions.** “I got scared and threw my phone out the window” tells the listener who did it. A phone “flying out the window” hides the character’s choice when they were the one who threw it.
-- **Identify the person affected.** “Ms. Fátima spilled juice on Mr. Valdir” tells the listener who was involved.
-- **Use everyday Brazilian Portuguese.** Phrases such as `tô`, `pra`, `a gente`, `aí`, and `mas` sound conversational. The Portuguese guide avoids formal verbs, literary transitions, and stock terms such as `adentrar`, `repentinamente`, `contudo`, and `vale ressaltar`. In English, the equivalent issue is reaching for words like “thereupon” or phrases like “it is worth noting” in a character’s casual story.
-- **Build complete thoughts.** A short punch line works when the subject is obvious. “It died” works just after the phone flies out the window. A string of fragments with missing subjects is harder to follow.
-- **Avoid common AI writing habits.** Watch for formulaic contrasts, automatic lists of three, empty lines that sound profound, throat-clearing before the point, answering an objection nobody raised, and starting several sentences the same way.
-- **Read it aloud.** Can a listener tell who did what to whom without the images? Would a teenager use those words aloud? Revise any line that fails.
+- **Make it clear who acts and who is affected.** Use a name or pronoun when the grammar, context, or clarity calls for it. Implicit subjects work when they are natural in the language and listeners can follow who did what.
+- **Give the action to the person who took it.** Keep the protagonist in first person. If they threw their phone out the window, let the audience hear that choice in the narration.
+- **Choose everyday words.** Use expressions, contractions, and sentence structures that fit the character, setting, and audience. Choose the level of formality and slang to suit the scene.
+- **Make thoughts easy to follow.** A short punch line works when the context makes its subject clear.
+- **Check for stock writing.** Look for repeated sentence openings, automatic lists, empty flourishes, and throat-clearing before the point.
+- **Read it aloud.** Can the audience follow who did what to whom without seeing the screen? Does the line sound natural in this language? Fix the lines that fail.
 
 ## A fair plot twist
 
@@ -59,7 +57,7 @@ The protagonist is telling a friend what they lived through. Give them the rhyth
 ## Cover and opening hook
 
 - Treat the first frame as the Short's cover. Compose a readable shot with a clear focal point and the rule already in action. Open on movement or visible change and start the narration at the premise.
-- By one second, a viewer on mute can spot what's strange. By three seconds, something visible changes for a character. At five seconds, the audience has a specific question about this story. Record it under `# Gancho visual:`, the visual hook heading.
+- By one second, a viewer on mute can spot what's strange. By three seconds, something visible changes for a character. At five seconds, the audience has a specific question about this story. Record it under a visual hook heading in the delivery language.
 
 ## Visible story beats
 
