@@ -1,4 +1,4 @@
-# Diretor de Animação
+# Roblox Animation Skill para Blender
 
 **Roblox Animation Skill** transforma uma ideia em um pacote criativo para produzir animações verticais em estilo Roblox no Blender. Uma chamada cobre premissa, bíblia, roteiro, crítica, ambientação, stills e decupagem.
 
@@ -7,8 +7,8 @@
 Clone o repositório e abra a pasta no seu editor.
 
 ```sh
-git clone https://github.com/Hyant4/diretor-de-animacao.git
-cd diretor-de-animacao
+git clone https://github.com/Hyant4/Roblox-Blender-Animation-Skill.git
+cd Roblox-Blender-Animation-Skill
 ```
 
 | Ferramenta | Onde fica a skill | Como chamar |
