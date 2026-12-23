@@ -200,6 +200,8 @@ def _autoteste():
 
 
 if __name__ == "__main__":
+    # No Windows a saída redirecionada é cp1252 e o 🔴 derrubava o relatório ao mostrar um achado.
+    sys.stdout.reconfigure(encoding="utf-8")
     _autoteste()
     p = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     p.add_argument("etapa", choices=("juizes", "conferir"))

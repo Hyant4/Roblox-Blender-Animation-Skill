@@ -3,7 +3,8 @@
 ## Story bible
 
 - **Premise.** State the rule and the risk it creates in one sentence.
-- **Protagonist.** State what they want now, what failure costs, and the choice that makes things worse.
+- **Drama.** State who the two people are, what one wants from the other, and what the final choice costs.
+- **Protagonist.** State what they want now, what failure costs, why they act today, and the choice that makes things worse.
 - **Rule and limits.** Define who is affected, under which conditions, and what exception the story demonstrates.
 - **Setting.** List the town, locations in order, signs of the rule in everyday life, and the cast in context.
 - **Escalation.** Identify the first obstacle, the worst consequence, and the final choice.
@@ -19,6 +20,8 @@ Record the title, type of twist, estimated runtime, focal point in the first fra
 **Visible action.** Name the character, gesture or movement, prop, and consequence.
 
 **Spoken text.** Give the dialogue or narration that adds something to the image.
+
+**Silence.** Give the length and action of any part without speech.
 
 **Continuity.** Track positions, prop states, planted clues, and what viewers know at this point.
 

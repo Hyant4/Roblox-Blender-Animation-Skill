@@ -3,7 +3,8 @@
 ## Bíblia
 
 - **Premissa:** em uma frase, a regra e o risco que ela cria.
-- **Protagonista:** desejo imediato, custo de falhar e escolha que complica a situação.
+- **Drama:** quem são as duas pessoas, o que uma quer da outra e o que se perde na escolha final.
+- **Protagonista:** desejo imediato, custo de falhar, por que age hoje e escolha que complica a situação.
 - **Regra e limites:** quem é afetado, em que condição, qual exceção a história prova.
 - **Ambientação:** cidade, locações em ordem, sinais da regra na rotina e elenco no cenário.
 - **Escalada:** obstáculo inicial, pior consequência, escolha final.
@@ -19,6 +20,8 @@ No cabeçalho, registre título, tipo de virada, duração estimada, foco do qua
 **Ação visível:** personagem, gesto ou deslocamento, objeto e consequência.
 
 **Texto falado:** fala ou narração que acrescenta informação à imagem.
+
+**Silêncio:** duração e ação das partes sem fala, se houver.
 
 **Continuidade:** posições, estado dos objetos, pistas plantadas e informação que o público tem neste ponto.
 

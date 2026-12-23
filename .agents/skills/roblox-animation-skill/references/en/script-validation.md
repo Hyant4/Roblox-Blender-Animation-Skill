@@ -4,7 +4,7 @@ The checker in the skill's `scripts/` folder runs two independent reviewers in c
 
 1. Start with an editorial pass using [Script critique](script-critique.md) and record the fixes.
 2. Run the commands from your project's root. Use the `.claude/skills` prefix if you installed the skill there. Pass the delivery language with `--language` and include the requested regional variety when relevant. Without that option, the reviewers use the script's main language.
-3. Fix the causes of blocking findings and run the check again. Report remaining issues or unavailable CLIs.
+3. Fix the causes of blocking findings and run both commands again, for two rounds at most. Reports quote exact lines, so they stop being valid when the script changes. Leave the `juiz-*.json` files unedited. Report remaining issues or unavailable CLIs.
 
 ```sh
 python .agents/skills/roblox-animation-skill/scripts/conferir_roteiro.py juizes roteiros/NN-nome-roteiro.md --biblia roteiros/NN-nome-biblia.md --language "<delivery language>"

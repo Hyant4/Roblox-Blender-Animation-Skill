@@ -15,9 +15,17 @@ cenários e crítica saem completos, em prosa normal, com o detalhe que o mundo 
 - **Alerta de repetição:** boa parte do catálogo usa "o narrador ou o protagonista era o problema".
   Nunca repita a virada, a cidade, o elenco nem o motor de tensão do episódio anterior.
 
+## Premissa
+Julgue a premissa pela história que dá para escrever, não pela esperteza da regra.
+- **Comece pelo drama:** quem são as duas pessoas, o que uma quer da outra e o que alguém vai ter que perder ou escolher. Depois crie a regra que torna essa escolha impossível de adiar.
+- **Sem ideia inicial?** Pergunte que sentimento ou que tipo de relação a pessoa quer. Traga no máximo 3 premissas, cada uma com a relação, a regra, a escolha final e a imagem mais forte. Diga qual você faria.
+- **Teste:** a escolha final dói? A regra aparece numa imagem só, no mudo? Rende três obstáculos diferentes? Se depende de luta corporal, perseguição ou gesto fino, avise: avatares R6 têm poucas articulações, e a cena custa mais animação. Tensão em rosto, objeto, espera e revelação rende mais.
+- **Aprovação em partes,** quando a pessoa quiser acompanhar: mundo e regra; protagonista, relação e trama; viradas e final.
+- **Inspiração em obra existente:** leia críticas e resumos antes de escrever. Crie nomes, falas e cidade próprios e anote o crédito para a descrição do vídeo.
+
 ## Formato
-- 9:16, 1080×1920, 30 fps. Duração ditada pelo arco: 100–155 s quando a história sustenta, máximo de 180 s para o vídeo completo, incluindo 2,5 s de cartela. Nunca estique sem função nem acelere artificialmente.
-- Estimativa: ~2,7 palavras por segundo já com respiros (faixa de 2,4 a 3,0).
+- 9:16, 1080×1920, 30 fps. Mire cerca de 2 minutos num episódio avulso (~350 palavras faladas), com máximo de 180 s para o vídeo completo, incluindo 2,5 s de cartela. Se passar, corte uma subtrama inteira em vez de espremer frases. Nunca estique sem função nem acelere artificialmente.
+- Estimativa: ~2,9 palavras por segundo já com respiros, em português (faixa de 2,4 a 3,1). Some à parte o tempo das cenas sem fala.
 - **Filmável em blocos Roblox.** Planeje com avatares R6, emoções legíveis, ações físicas simples e cenários que caibam na produção. Consulte [Ambientação](ambientacao.md). Descreva as peças e ações faltantes no cabeçalho, em «O que precisa no Blender».
 
 ## Fórmula da abertura
@@ -34,7 +42,8 @@ O mundo existe, mas é **mostrado pelo perigo**, nunca explicado antes da histó
 5. **Duas viradas.** ~60%: a primeira quebra a expectativa (o que parecia salvação não funciona). ~75%: a segunda reenquadra
    a regra ou o aliado. Nada de revelar o segredo antes. No máximo ~15 s de resolução depois do twist.
 6. **Coda seca (5–10 s).** A última imagem ou frase inverte ou ironiza o protagonista. O twist precisa ser **reenviável**:
-   algo que o espectador manda a alguém ("isso é a sua cara").
+   algo que o espectador manda a alguém ("isso é a sua cara"). A última imagem precisa ser **inequívoca**: quem vê no
+   mudo entende o que aconteceu.
 7. **Narração em 1ª pessoa, diálogo mínimo.** Personagem fala só quando a cena exige, em uma frase curta. No máximo 4
    personagens nomeados.
 8. **Loop textual é opcional:** só se o final fechar bem sozinho.
@@ -50,6 +59,12 @@ O protagonista conta a um amigo algo que viveu. Escreva com vocabulário e ritmo
 - **Evite fórmulas repetidas.** Confira sequências de frases com a mesma abertura, listas por reflexo, floreios vazios e preâmbulos antes do ponto.
 - **Leia em voz alta.** Dá para entender quem fez o quê, com quem, sem ver a imagem? A fala soa natural nesse idioma? Revise os trechos que falharem.
 
+## Diálogo e silêncio
+- O personagem fala quando a relação muda: pede, mente, ameaça, desiste. Corte a fala que só repete a imagem ou a narração.
+- Escreva a fala com apoio para a emoção. Uma frase curta demais costuma soar seca na voz.
+- No clímax, ninguém anuncia o golpe nem explica o que se vê. A última fala prepara; depois vêm silêncio, imagem e música.
+- A ação tem tempo próprio. Deixe luta e revelação sem narração por cima e registre no roteiro quanto dura o silêncio e o que acontece nele.
+
 ## Plot twist justo
 - Pelo menos 3 pistas plantadas antes da virada, cada uma com outra explicação plausível na hora.
 - Sem mentira de narrador: o despiste vem de omissão, interpretação errada ou personagem que se engana.
@@ -59,10 +74,19 @@ O protagonista conta a um amigo algo que viveu. Escreva com vocabulário e ritmo
 | Pista | Frase (índice) | Como a câmera mostra | Outra explicação na hora |
 |---|---|---|---|
 
+## Furos que mais aparecem
+São os achados mais comuns dos juízes independentes. Teste cada um antes da crítica:
+1. **Regra quebrada.** Passe cada acontecimento pela regra como ela foi dita na abertura. Em série, confira também as regras das partes anteriores.
+2. **Personagem que ignora o óbvio.** Em cada perigo, pergunte por que ele não avisou, não saiu, não ligou ou não usou o poder que já mostrou. Responda numa frase ou mude a ação.
+3. **Coincidência.** Alguém precisa causar o acontecimento. "O boné dele caiu, e eu vi o fone" é acaso; "eu puxei o boné dele, e eu vi o fone" é escolha.
+4. **Por que agora?** Diga o que mudou hoje. Se já era assim há anos, a surpresa é falsa.
+5. **Salto da pista para a conclusão.** O narrador só afirma o que viu, ouviu ou descobriu em cena.
+
 ## Capa e gancho (quadro zero)
 - O quadro zero é a capa do Short: plano legível, elemento-chave claro, a regra já em ação. Proibido "olá" e abertura parada.
 - Até 1 s, quem vê no mudo aponta o detalhe estranho. Até 3 s, uma mudança visível que importa para alguém. Aos 5 s, a
   pergunta do público é específica da história. Registre o gancho visual no cabeçalho, com o título da seção no idioma da entrega.
+- O gancho é uma cena construída: uma ação contínua em poucos planos, não uma colagem de imagens soltas.
 
 ## Momentos visuais (o que acontece na tela, não onde a câmera vai)
 Marque os acontecimentos para a etapa de [Direção de câmera](diretor-de-camera.md), que detalha os stills e escreve a decupagem.
@@ -70,7 +94,7 @@ Marque os acontecimentos para a etapa de [Direção de câmera](diretor-de-camer
 - Para cada frase, anote **que acontecimento visível a prova**: quem faz o quê, com que objeto, e a consequência.
 - Toda palavra concreta (objeto, lugar, pessoa) precisa de algo para mostrar na tela.
 - Diga como a regra aparece **no mundo**: um objeto no cenário (linha, placa, placar) e figurantes vivendo com ela.
-- Cada virada e punchline tem uma reação visível (close guardado para ela). Sem som de impacto.
+- Cada virada e punchline tem uma reação visível (close guardado para ela). Reserve o som de impacto para cenas de luta; nas outras, deixe a reação trabalhar.
 
 ## Dinâmica e retenção
 - Nada de trecho morto: sempre algo novo para o olho ou para a cabeça (pose, objeto, informação, ângulo).
@@ -93,16 +117,18 @@ portão. Só 🔴 (quebra de história ou premissa) bloqueia; 🟡 anota e segue
 2. Conflito começa em ≤ 25%? Qual %?
 3. Motor de tensão sobe a cada cena e o protagonista escolhe e age? Qual?
 4. Duas viradas (~60% e ~75%), segredo não entregue antes, resolução ≤ ~15 s? Informe os % reais.
-5. Coda seca e reenviável? A capa funciona?
+5. Coda seca e reenviável? A capa funciona? A última imagem é inequívoca no mudo?
 6. Cada ação tem gatilho, objetivo e consequência ("portanto/mas"), e os outros reagem de forma plausível?
 7. Cabe em 180 s e cada cena tem função? Tudo é filmável no motor Roblox?
 8. Cada frase tem um acontecimento visível, e cada virada tem uma reação na tela? Nenhum trecho morto?
 9. Toda ação diz quem faz e em quem, sem palavra que ninguém fala (seção "Narração falada")? Cite a pior frase e como ficou.
+10. Passou nos cinco "Furos que mais aparecem"? Cite o mais fraco e a frase que o resolve.
+11. Que cena sairia sem ninguém sentir falta? Corte-a.
 
 ## Passos
-0. **Bíblia de bastidor** em `roteiros/NN-nome-biblia.md` (curta, só o que a história usa): regra e consequências no dia a
-   dia; motor de tensão; protagonista (quer agora, perde se falhar, defeito); antagonista com lógica própria; elenco (≤ 4
-   nomeados, com roupa, cores e rosto do catálogo) e como figurantes reagem; objetos plantados e onde pagam; pergunta
+0. **Premissa e bíblia de bastidor.** Escolha a premissa (seção "Premissa") e escreva a bíblia em `roteiros/NN-nome-biblia.md` (curta, só o que a história usa): regra e consequências no dia a
+   dia; motor de tensão; protagonista (quer agora, perde se falhar, defeito, por que hoje); antagonista com lógica própria; elenco (≤ 4
+   nomeados, com roupa, cores e expressões) e como figurantes reagem; objetos plantados e onde pagam; pergunta
    central, as duas viradas e a coda; cidade (estilo, semente, clima) e lugares, cada um com função na trama.
    **Rode o Portão 1.**
 1. **Roteiro** em `roteiros/NN-nome-roteiro.md`, com cenas numeradas, falas ou narração escritas por extenso e a ação que prova cada trecho. Use o [modelo de episódio](modelo-episodio.md) como ponto de partida.
@@ -110,7 +136,7 @@ portão. Só 🔴 (quebra de história ou premissa) bloqueia; 🟡 anota e segue
    elenco, mundo, cenas com os momentos visuais e "O que precisa no Blender".
    **Rode o Portão 2.** Depois releia como espectador cético ("por que ele fez isso?", "de onde saiu isso?", "o final faz
    sentido?") e corrija.
-   Aplique a [Crítica de roteiro](critica-de-roteiro.md), resolva os furos e salve o parecer em `outputs/NN-nome/critica_roteiro.md`. Se os CLIs estiverem disponíveis, use o [verificador de pareceres](validacao.md). Registre achados em aberto e qualquer verificação indisponível.
+   Aplique a [Crítica de roteiro](critica-de-roteiro.md), resolva os furos e salve o parecer em `outputs/NN-nome/critica_roteiro.md`. Se os CLIs estiverem disponíveis, use o [verificador de pareceres](validacao.md). Faça no máximo 2 rodadas de correção com os juízes. Os 🔴 que sobrarem vão para o checkpoint, cada um com uma sugestão; quem aceita um 🔴 é a pessoa que pediu o episódio. Registre a decisão, os achados em aberto e qualquer verificação indisponível.
 
 2. **Proposta visual.** Defina cidade, locações, elenco, objetos que fazem a regra funcionar e o que muda de um lugar para o outro. Especifique os stills necessários para aprovar o quadro zero, o visual do elenco, o cenário e uma reação importante. Para cada still, descreva ação congelada, posição de câmera, foco, luz, escala e espaço da legenda.
 3. **Checkpoint 1.** Entregue bíblia, roteiro, pareceres, requisitos de ambientação e proposta de stills. Resuma a regra e o risco da abertura, o que muda até 3 s e a pergunta que fica aos 5 s. Se a pessoa pediu um checkpoint, espere aprovação. Para uma entrega completa, use este checkpoint para conferir as entregas e prossiga.
@@ -123,8 +149,8 @@ portão. Só 🔴 (quebra de história ou premissa) bloqueia; 🟡 anota e segue
 
 ## Modo Melhorar (roteiro existente)
 Leia o roteiro e a bíblia (se houver), rode os dois portões, aplique a [Crítica de roteiro](critica-de-roteiro.md), liste problemas por gravidade,
-corrija e reaudite.
+corrija e reaudite. Mostre o antes e o depois das frases que mudaram. Se a voz já foi gravada, avise quais falas precisam ser regravadas.
 
 ## Modo Parte 2
-Releia a parte 1 (roteiro, bíblia, crítica): mantenha regra, cidade e elenco; a parte 2 tem arco próprio, paga perguntas
-abertas e termina em coda ou gancho.
+Releia todas as partes anteriores (roteiro, bíblia, crítica). Antes de propor uma virada, liste as regras já ditas e as perguntas em aberto. Mantenha regra, cidade e elenco. A nova parte tem arco próprio, paga ao menos uma
+pergunta aberta e termina em coda ou gancho.

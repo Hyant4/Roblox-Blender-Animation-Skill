@@ -4,7 +4,7 @@ O verificador acompanha a skill em `scripts/`, com o [prompt](../scripts/juiz_ro
 
 1. Para a crítica editorial inicial, use [Crítica de roteiro](critica-de-roteiro.md) e registre as correções.
 2. Rode os comandos da raiz do projeto. Troque o prefixo se a skill estiver em `.claude/skills`. Passe o idioma de entrega com `--language`, incluindo a variante quando houver. Sem a opção, os juízes usam o idioma principal do roteiro.
-3. Corrija a causa dos achados vermelhos e repita a validação. Informe os problemas que seguirem em aberto ou a indisponibilidade dos CLIs.
+3. Corrija a causa dos achados vermelhos e rode os dois comandos de novo, em no máximo 2 rodadas. Os pareceres citam frases exatas e perdem a validade quando o roteiro muda. Não edite os arquivos `juiz-*.json`. Informe os problemas que seguirem em aberto ou a indisponibilidade dos CLIs.
 
 ```sh
 python .agents/skills/roblox-animation-skill/scripts/conferir_roteiro.py juizes roteiros/NN-nome-roteiro.md --biblia roteiros/NN-nome-biblia.md --language "<idioma da entrega>"
